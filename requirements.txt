@@ -1,0 +1,19 @@
+# Core
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+
+# Data & visualization
+Pillow>=9.0.0
+matplotlib>=3.7.0
+
+# GIF generation (for demo video)
+imageio>=2.31.0
+
+# Evaluation metrics
+pytorch-fid>=0.3.0
+scikit-image>=0.21.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
